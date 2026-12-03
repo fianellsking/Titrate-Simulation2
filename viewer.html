@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เอกสารการไทเทรต</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="viewer">
+        <header class="topbar">
+            <a class="back" href="selection.html">← กลับ</a>
+            <div class="title"><h1 id="docTitle">เอกสาร</h1></div>
+            <div class="actions">
+                <a class="btn" id="openLink" target="_blank" rel="noopener">เปิดเต็มจอ</a>
+                <a class="btn" id="downloadLink" download>ดาวน์โหลด</a>
+            </div>
+        </header>
+        <div class="notice card" id="notice" hidden></div>
+        <iframe id="frame" title="เอกสาร PDF" hidden></iframe>
+    </main>
+    <script src="js/viewer.js"></script>
+</body>
+</html>
